@@ -1,5 +1,3 @@
-# Introdução ao Problema e Contexto
-
 Este documento tem como objetivo apresentar o contexto e a relevância do problema abordado neste projeto, bem como detalhar a motivação para a sua resolução.
 
 ## Problema e Contexto
