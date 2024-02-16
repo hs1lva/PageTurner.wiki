@@ -10,6 +10,6 @@ A comunidade de leitores está constantemente à procura de formas de expandir o
 
 ## Motivação para a Resolução do Problema
 
-A criação de uma plataforma que permita aos utilizadores registar, avaliar e trocar livros entre si visa preencher essa lacuna no mercado e oferecer uma solução abrangente para a comunidade de leitores. Além disso, a possibilidade de explorar modelos de negócios adicionais, como a gestão da troca com pontos de recolha, abre oportunidades para monetizar o serviço e adicionar valor aos utilizadores.
+A criação de uma plataforma que permita aos utilizadores registar, avaliar e trocar livros entre si visa preencher essa lacuna no mercado e oferecer uma solução abrangente para a comunidade de leitores.
 
 
