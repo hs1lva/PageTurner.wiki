@@ -1,14 +1,15 @@
 Este documento tem como objetivo apresentar o contexto e a relevância do problema abordado neste projeto, bem como detalhar a motivação para a sua resolução.
 
-## Problema e Contexto
+## Descrição do Problema
 
-A crescente comunidade de leitores tem procurado uma plataforma online onde possam partilhar opiniões sobre livros, descobrir novos títulos e interagir com outros entusiastas da literatura. No entanto, a falta de uma plataforma centralizada para este fim tem sido uma lacuna no mercado, dificultando a comunicação e partilha entre os leitores.
+A ausência de uma plataforma centralizada para a comunidade de leitores tem sido uma falha no mercado, dificultando a interação e a troca de experiências entre os apaixonados por livros. Atualmente, os leitores enfrentam desafios ao tentar registar os seus livros, partilhar as suas opiniões e descobrir novas leituras de interesse.
 
 ## Relevância do Problema
 
-A necessidade de uma plataforma que atenda às demandas dos amantes da leitura é evidente no cenário atual. Com o aumento do acesso à internet e o crescimento das redes sociais, os leitores procuram cada vez mais comunidades online onde possam encontrar recomendações personalizadas, partilhar experiências de leitura ou até mesmo livros e participar de discussões literárias.
+A comunidade de leitores está constantemente à procura de formas de expandir os seus horizontes literários e de se conectar com outros amantes da leitura. Uma plataforma online dedicada a este propósito é essencial para facilitar essa interação e fornecer um espaço onde os leitores possam reunir-se, partilhar as suas experiências e descobrir novos títulos.
 
 ## Motivação para a Resolução do Problema
 
-A criação de uma plataforma que preencha essa lacuna no mercado é motivada pela vontade de proporcionar uma experiência enriquecedora para os utilizadores. Ao oferecer um espaço onde os leitores possam interagir, descobrir novos livros e partilhar as suas opiniões, esperamos promover o hábito da leitura e estimular o debate e a troca de conhecimento na comunidade literária.
+A criação de uma plataforma que permita aos utilizadores registar, avaliar e trocar livros entre si visa preencher essa lacuna no mercado e oferecer uma solução abrangente para a comunidade de leitores. Além disso, a possibilidade de explorar modelos de negócios adicionais, como a gestão da troca com pontos de recolha, abre oportunidades para monetizar o serviço e adicionar valor aos utilizadores.
+
 
