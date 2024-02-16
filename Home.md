@@ -12,4 +12,9 @@ A comunidade de leitores está constantemente à procura de formas de expandir o
 
 A criação de uma plataforma que permita aos utilizadores registar, avaliar e trocar livros entre si visa preencher essa lacuna no mercado e oferecer uma solução abrangente para a comunidade de leitores.
 
+## Identificar Atores do Sistema e as suas Necessidades
 
+Os principais atores do sistema são:
+- Utilizadores: Necessitam de uma plataforma fácil de usar para registar os seus livros, partilhar opiniões, trocar livros, descobrir novas leituras e interagir com outros leitores.
+- Administradores: Necessitam de ferramentas de gestão eficazes para monitorizar a atividade dos utilizadores, moderar conteúdos e garantir o bom funcionamento da plataforma.
+- Equipa de Suporte: Responsável por responder a reclamações, esclarecer dúvidas e se for o caso, fornecer informações aos utilizadores sobre o processo de troca de livros.
