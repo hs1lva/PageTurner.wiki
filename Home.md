@@ -2,11 +2,16 @@ Este documento tem como objetivo apresentar o contexto e a relevância do proble
 
 ## Descrição do Problema
 
-A ausência de uma plataforma centralizada para a comunidade de leitores tem sido uma falha no mercado, dificultando a interação e a troca de experiências entre os apaixonados por livros. Atualmente, os leitores enfrentam desafios ao tentar registar os seus livros, partilhar as suas opiniões e descobrir novas leituras de interesse.
+No mundo atual, onde existem varias formas de entretenimento a competir pela atenção das pessoas, o habito pela leitura foi esmorecendo. Um artigo recente publicado pelo jornal Expresso destaca uma realidade preocupante em Portugal: de acordo com um inquérito conduzido pela Fundação Gulbenkian e pelo Instituto de Ciências Sociais da Universidade de Lisboa, surpreendentes 61% dos portugueses não leram um único livro no último ano.
+
+Esta estatística é preocupante, para abordar esta lacuna e promover a comunidade de leitura, surge o projeto PageTurner. O PageTurner é uma plataforma online que dedicada a reunir e incentivar leitores de todas as partes, oferecendo um refugio virtual onde podem criar perfis, registar os seus livros, partilhar resumos. Além disso, a plataforma oferece recursos adicionais, como download de livros de domínio publico, recomendações personalizadas e a oportunidade de trocar livros entre os membros da comunidade.
+
+Link para o artigo:
+https://amp.expresso.pt/cultura/2022-02-16-61-dos-portugueses-nao-leram-um-so-livro-no-ultimo-ano
 
 ## Relevância do Problema
 
-A comunidade de leitores está constantemente à procura de formas de expandir os seus horizontes literários e de se conectar com outros amantes da leitura. Uma plataforma online dedicada a este propósito é essencial para facilitar essa interação e fornecer um espaço onde os leitores possam reunir-se, partilhar as suas experiências e descobrir novos títulos.
+A leitura desempenha um papel fundamental no desenvolvimento pessoal, educacional e cultural de indivíduos e comunidades. No entanto, apesar dos varios benefícios que a leitura oferece, está a competir com uma adicta concorrencia digital. O plataforma PageTurner pretende aproveitar o espaço digital para (re)inserir o habito de leitura.
 
 ## Motivação para a Resolução do Problema
 
