@@ -15,9 +15,9 @@ A leitura desempenha um papel fundamental no desenvolvimento pessoal, educaciona
 
 ## Motivação para a Resolução do Problema
 
-A criação de uma plataforma que permita aos utilizadores registar, avaliar e trocar livros entre si visa preencher essa lacuna no mercado e oferecer uma solução abrangente para a comunidade de leitores.
+A motivação para resolver o problema do declínio do hábito de leitura diante da concorrência digital é impulsionada pelo reconhecimento do poder transformador da leitura e a preocupação com as gerações futuras, pois a falta de interesse pela leitura pode comprometer o desenvolvimento intelectual e emocional das próximas gerações, acreditamos que irá por em causa o seu pensamento critico.
 
-## Identificar Atores do Sistema e as suas Necessidades
+## Identificar Atores do Sistema e as suas necessidades
 
 Os principais atores do sistema são:
 - Utilizadores: Necessitam de uma plataforma fácil de usar para registar os seus livros, partilhar opiniões, trocar livros, descobrir novas leituras e interagir com outros leitores.
