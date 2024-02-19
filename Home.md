@@ -26,18 +26,8 @@ Os principais atores do sistema são:
 
 ## Objetivos Gerais do Projeto
 
-O projeto tem como objetivo principal desenvolver uma plataforma online dedicada à comunidade de leitores, proporcionando um ambiente interativo para registar, avaliar e trocar livros entre os utilizadores. Além disso, visa criar uma experiência enriquecedora para os leitores, permitindo-lhes descobrir novos títulos, interagir com outros membros da comunidade e expandir os seus horizontes literários.
+O PageTurner tem como principal objetivo promover a comunidade de leitura, criando assim, um espaço virtual, fácil e intuitivo, onde os utilizadores podem registar os seus livros e partilhar as suas opiniões sobre os livros que leram. Além disso, a plataforma oferece recursos adicionais, como recomendações personalizadas com base nas preferências de leitura de cada utilizador e a possibilidade de trocar livros entre os membros da comunidade. Para incentivar a participação ativa, o PageTurner tem também um sistema de recompensas, que premia os utilizadores cujos resumos sejam melhor classificados pela comunidade.
 
-### Objetivos Específicos
-
-1. **Facilitar o Registo de Livros**: Criar um sistema intuitivo para os utilizadores registarem os seus livros na plataforma, incluindo informações como título, autor, género, entre outros.
-
-2. **Promover a Avaliação de Livros**: Incentivar os utilizadores a partilhar as suas opiniões e avaliações sobre os livros que leram, fornecendo uma plataforma para escrever resenhas detalhadas e atribuir classificações.
-
-3. **Facilitar a Troca de Livros**: Implementar um sistema de troca de livros entre os utilizadores, permitindo-lhes negociar e enviar livros uns aos outros de forma segura e eficiente.
-
-4. **Oferecer Recomendações Personalizadas**: Utilizar algoritmos de recomendação para sugerir livros com base nos interesses e nas preferências de leitura de cada utilizador, ajudando-os a descobrir novas leituras que possam gostar.
-
-5. **Fomentar a Interatividade**: Criar recursos que incentivem a interação entre os utilizadores, como grupos de discussão sobre livros, listas de leitura recomendadas e eventos literários virtuais.
-
-Estes objetivos visam criar uma plataforma abrangente e envolvente para a comunidade de leitores, fornecendo-lhes uma ferramenta poderosa para explorar, partilhar e desfrutar do mundo da literatura.
+** Promover a Comunidade de Leitura;
+** Incentivar a participação ativa;
+** Experiencia facil e intuitiva.
