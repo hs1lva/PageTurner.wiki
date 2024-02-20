@@ -22,14 +22,13 @@ A motivação para resolver o problema do declínio do hábito de leitura diante
 Os principais atores do sistema são:
 - Utilizadores: Necessitam de uma plataforma fácil de usar para registar os seus livros, partilhar opiniões, trocar livros, descobrir novas leituras e interagir com outros leitores.
 - Administradores: Necessitam de ferramentas de gestão eficazes para monitorizar a atividade dos utilizadores, moderar conteúdos e garantir o bom funcionamento da plataforma.
-- Equipa de Suporte: Responsável por responder a reclamações, esclarecer dúvidas e se for o caso, fornecer informações aos utilizadores sobre o processo de troca de livros.
 
 ## Stakeholders
 
-- Investidores
 - Equipa de Gestão
 - Desenvolvedores e Designers
 - Utilizadores Finais (Comunidade de Leitura)
+- Parceiros (Espaços de leitura que apoiem este projeto)
 
 ## Objetivos Gerais do Projeto
 
