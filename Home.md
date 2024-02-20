@@ -32,7 +32,7 @@ Os principais atores do sistema são:
 
 ## Objetivos Gerais do Projeto
 
-O PageTurner tem como principal objetivo promover a comunidade de leitura, criando assim, um espaço virtual, fácil e intuitivo, onde os utilizadores podem registar os seus livros e partilhar as suas opiniões sobre os livros que leram. Além disso, a plataforma oferece recursos adicionais, como recomendações personalizadas com base nas preferências de leitura de cada utilizador e a possibilidade de trocar livros entre os membros da comunidade. Para incentivar a participação ativa, o PageTurner tem também um sistema de recompensas, que premia os utilizadores cujos resumos sejam melhor classificados pela comunidade.
+O PageTurner tem como principal objetivo promover a comunidade de leitura, criando assim, um espaço virtual, fácil e intuitivo, onde os utilizadores podem registar os seus livros e partilhar as suas opiniões sobre os livros que leram. Além disso, a plataforma oferece recursos adicionais, como recomendações personalizadas com base nas preferências de leitura de cada utilizador e a possibilidade de trocar livros entre os membros da comunidade.
 
 * Promover a Comunidade de Leitura;
 * Incentivar a participação ativa;
