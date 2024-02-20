@@ -24,6 +24,13 @@ Os principais atores do sistema são:
 - Administradores: Necessitam de ferramentas de gestão eficazes para monitorizar a atividade dos utilizadores, moderar conteúdos e garantir o bom funcionamento da plataforma.
 - Equipa de Suporte: Responsável por responder a reclamações, esclarecer dúvidas e se for o caso, fornecer informações aos utilizadores sobre o processo de troca de livros.
 
+## Stakeholders
+
+- Investidores
+- Equipa de Gestão
+- Desenvolvedores e Designers
+- Utilizadores Finais (Comunidade de Leitura)
+
 ## Objetivos Gerais do Projeto
 
 O PageTurner tem como principal objetivo promover a comunidade de leitura, criando assim, um espaço virtual, fácil e intuitivo, onde os utilizadores podem registar os seus livros e partilhar as suas opiniões sobre os livros que leram. Além disso, a plataforma oferece recursos adicionais, como recomendações personalizadas com base nas preferências de leitura de cada utilizador e a possibilidade de trocar livros entre os membros da comunidade. Para incentivar a participação ativa, o PageTurner tem também um sistema de recompensas, que premia os utilizadores cujos resumos sejam melhor classificados pela comunidade.
