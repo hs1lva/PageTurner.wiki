@@ -38,7 +38,7 @@ O PageTurner tem como principal objetivo promover a comunidade de leitura, crian
 * Incentivar a participação ativa em temas literários;
 * Transmitir uma experiência fácil e intuitiva.
 
-## Termos utilizados
+## Termos utilizados no Projeto
 
 - Estante Pessoal - Uma lista de livros que o utilizador cria para futuramente avaliar ou comentar.
 - Estante de Troca - Uma lista de livros que o utilizador tem e está a disponibilizar para a troca.
