@@ -20,14 +20,14 @@ A motivação para resolver o problema do declínio do hábito de leitura diante
 ## Identificar Atores do Sistema e as suas necessidades
 
 Os principais atores do sistema são:
-- Utilizadores: Necessitam de uma plataforma fácil de usar para registar os seus livros, partilhar opiniões, trocar livros, descobrir novas leituras e interagir com outros leitores.
+- Leitores: Necessitam de uma plataforma fácil de usar para registar os seus livros, partilhar opiniões, trocar livros, descobrir novas leituras.
 - Administradores: Necessitam de ferramentas de gestão eficazes para monitorizar a atividade dos utilizadores, moderar conteúdos e garantir o bom funcionamento da plataforma.
 
 ## Stakeholders
 
 - Equipa de Gestão
 - Desenvolvedores e Designers
-- Utilizadores Finais (Comunidade de Leitura)
+- Utilizadores Finais (Leitores e Comunidade de Leitura)
 - Parceiros (Espaços de leitura que apoiem este projeto)
 
 ## Objetivos Gerais do Projeto
@@ -40,8 +40,8 @@ O PageTurner tem como principal objetivo promover a comunidade de leitura, crian
 
 ## Termos utilizados no Projeto
 
-- Estante Pessoal - Uma lista de livros que o utilizador cria para futuramente avaliar ou comentar.
-- Estante de Troca - Uma lista de livros que o utilizador tem e está a disponibilizar para a troca.
-- Estante de Desejos - Uma lista de livros que o utilizador pretende obter a partir da troca.
-- Perfil de Leitor - Uma interface que permite visualizar informações do utilizador bem como as estantes dele.
-- Perfil do Livro - Uma interface do livro que permite visualizar todas as informações do próprio livro, comentários e avaliações dadas por diversos utilizadores.
+- Estante Pessoal - Uma lista de livros que o leitor cria para futuramente avaliar ou comentar.
+- Estante de Troca - Uma lista de livros que o leitor tem e está a disponibilizar para a troca.
+- Estante de Desejos - Uma lista de livros que o leitor pretende obter a partir da troca.
+- Perfil de Leitor - Uma interface que permite visualizar informações do leitor bem como as estantes dele.
+- Perfil do Livro - Uma interface de uma classe abstrata "livro" que permite visualizar todas as informações do próprio livro, comentários e avaliações dadas por diversos leitores.
