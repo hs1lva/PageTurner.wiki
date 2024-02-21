@@ -43,3 +43,5 @@ O PageTurner tem como principal objetivo promover a comunidade de leitura, crian
 - Estante Pessoal - Uma lista de livros que o utilizador cria para futuramente avaliar ou comentar.
 - Estante de Troca - Uma lista de livros que o utilizador tem e está a disponibilizar para a troca.
 - Estante de Desejos - Uma lista de livros que o utilizador pretende obter a partir da troca.
+- Perfil de Utilizador - Uma interface que permite visualizar informações do utilizador bem como as estantes dele.
+- Perfil do Livro - Uma interface do livro que permite visualizar todas as informações do próprio livro, comentários e avaliações dadas por diversos utilizadores.
