@@ -44,6 +44,10 @@ O PageTurner tem como principal objetivo promover a comunidade de leitura, crian
 Este processo envolve várias etapas, desde a correspondência entre desejos dos leitores, pesquisa e visualização dos livros disponíveis até às solicitações e confirmações de trocas.
 Inclui interações entre os leitores e entre o sistema (para notificações e confirmações).
 
+- Sugestão de livros:
+Este processo implica uma leitura dos gostos do utilizador, analisando assim a categoria de livros que ele costuma ler e os autores.
+Inclui interações entre o utilizador e a base de dados.
+
 - Análise de Dados Estatísticos:
 Este processo implica a recolha e análise de dados estatísticos gerais e específicos dos leitores para fornecer insights sobre o desempenho da plataforma aos administradores e até mesmo dados estatísticos para punições.
 Inclui interações entre o sistema e a base de dados, bem como a apresentação de dados estatísticos através de um dashboard.
