@@ -15,8 +15,3 @@ O PageTurner está em desenvolvimento com o objetivo de criar um espaço virtual
 - **Avaliações e Resumos**: Avalie os livros que leu, atribua classificações e escreva resumos/comentários detalhadas para partilhar as suas opiniões com a comunidade.
 - **Recomendações Personalizadas**: Receba sugestões de leitura com base no histórico de leitura.
 - **Troca de Livros**: Participe na troca de livros entre os membros da comunidade para expandir a sua coleção e descobrir novos títulos.
-
-## Contribuições
-
-O PageTurner é um projeto em constante evolução e estamos sempre abertos a novas ideias e contribuições.
-
