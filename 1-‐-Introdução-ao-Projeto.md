@@ -40,9 +40,9 @@ O PageTurner tem como principal objetivo promover a comunidade de leitura, crian
 
 ## Principais Processos de Negócio Não Triviais
 
-- Troca de Livros:
-Este processo envolve várias etapas, desde a correspondência entre desejos dos leitores, pesquisa e visualização dos livros disponíveis até às solicitações e confirmações de trocas.
-Inclui interações entre os leitores e entre o sistema (para notificações e confirmações).
+- Troca por Correspondência: (...)
+
+- Troca de livros por estante de desejos: (....)
 
 - Sugestão de livros:
 Este processo implica uma leitura dos gostos do utilizador, analisando assim a categoria de livros que ele costuma ler, o idioma e os autores.
