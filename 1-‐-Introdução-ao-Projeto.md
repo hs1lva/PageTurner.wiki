@@ -45,7 +45,7 @@ Este processo envolve várias etapas, desde a correspondência entre desejos dos
 Inclui interações entre os leitores e entre o sistema (para notificações e confirmações).
 
 - Sugestão de livros:
-Este processo implica uma leitura dos gostos do utilizador, analisando assim a categoria de livros que ele costuma ler e os autores.
+Este processo implica uma leitura dos gostos do utilizador, analisando assim a categoria de livros que ele costuma ler, o idioma e os autores.
 Inclui interações entre o utilizador e a base de dados.
 
 - Análise de Dados Estatísticos:
