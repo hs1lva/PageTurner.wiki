@@ -38,6 +38,20 @@ O PageTurner tem como principal objetivo promover a comunidade de leitura, crian
 * Incentivar a participação ativa em temas literários;
 * Transmitir uma experiência fácil e intuitiva.
 
+## Principais Processos de Negócio Não Triviais
+
+- Troca de Livros:
+Este processo envolve várias etapas, desde a correspondência entre desejos dos leitores, pesquisa e visualização dos livros disponíveis até às solicitações e confirmações de trocas.
+Inclui interações entre os leitores e entre o sistema (para notificações e confirmações).
+
+- Análise de Dados Estatísticos:
+Este processo implica a recolha e análise de dados estatísticos gerais e específicos dos leitores para fornecer insights sobre o desempenho da plataforma aos administradores e até mesmo dados estatísticos para punições.
+Inclui interações entre o sistema e a base de dados, bem como a apresentação de dados estatísticos através de um dashboard.
+
+- Processo de Identificação e Remoção de Conteúdo Ofensivo:
+Este processo apesar de ser um delete de comentários (CRUD), envolve a deteção automática de conteúdo ofensivo, como comentários com linguagem inapropriada, pelo sistema, seguido da sua remoção. Os administradores têm acesso ao número de comentários eliminados por conteúdo ofensivo por cada leitor para possíveis medidas disciplinares. 
+Inclui interações entre o sistema e a base de dados para deteção e remoção de conteúdo, bem como entre o sistema e os administradores para análise e ação corretiva.
+
 ## Glossário do Projeto
 
 - Estante Pessoal - Uma lista de livros que o leitor cria para futuramente avaliar ou comentar.
