@@ -11,7 +11,7 @@ https://amp.expresso.pt/cultura/2022-02-16-61-dos-portugueses-nao-leram-um-so-li
 
 ## Relevância do Problema
 
-A leitura desempenha um papel fundamental no desenvolvimento pessoal, educacional e cultural de indivíduos e comunidades. No entanto, apesar dos varios benefícios que a leitura oferece, está a competir com uma adicta concorrencia digital. O plataforma PageTurner pretende aproveitar o espaço digital para (re)inserir o habito de leitura.
+A leitura desempenha um papel fundamental no desenvolvimento pessoal, educacional e cultural de indivíduos e comunidades. No entanto, apesar dos varios benefícios que a leitura oferece, está a competir com uma adicta concorrencia digital. A plataforma PageTurner pretende aproveitar o espaço digital para (re)inserir o habito de leitura.
 
 ## Motivação para a Resolução do Problema
 
