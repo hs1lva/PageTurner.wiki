@@ -40,9 +40,16 @@ O PageTurner tem como principal objetivo promover a comunidade de leitura, crian
 
 ## Principais Processos de Negócio Não Triviais
 
-- Troca por Correspondência: (...)
+- Troca por Correspondência:
+Neste processo, um leitor recebe uma solicitação de troca de outro leitor da comunidade, que tem um livro disponível na sua estante de troca que corresponde a um livro desejado na estante de desejos do utilizador.
+O utilizador verifica a solicitação recebida e decide aceitar ou rejeitar a proposta de troca.
+Se o utilizador aceitar a solicitação, os livros são trocados e removidos das respetivas estantes de troca e desejos.
 
-- Troca de livros por estante de desejos: (....)
+- Troca de Livros Direta:
+Neste processo, um leitor identifica um livro na estante de trocas do perfil de outro leitor e envia diretamente a solicitação de troca.
+O utilizador propõe uma troca enviando uma solicitação ao proprietário do livro desejado, oferecendo um livro disponível na sua própria estante de trocas.
+O proprietário do livro desejado recebe a solicitação de troca e decide aceitar ou rejeitar a proposta.
+Se a solicitação for aceite, os livros são trocados e removidos das respetivas estantes de trocas e desejos.
 
 - Sugestão de livros:
 Este processo implica uma leitura dos gostos do utilizador, analisando assim a categoria de livros que ele costuma ler, o idioma e os autores.
