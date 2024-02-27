@@ -17,7 +17,7 @@
 | 19 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Solicitação de troca de livro a partir da estante de trocas | | |
 | 20 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Aceitação ou rejeição de solicitação de troca de livros | | |
 | 26 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Notificações por email sobre aprovação de solicitação de troca | | |
-| 31 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Administrador | Banimento de utilizador por uso repetido de palavras ofensivas nos comentários | | |
+| 31 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Administrador | Banimento de utilizador | | |
 | 3 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Sistema | Confirmação da autenticidade do utilizador via email | | |
 | 6 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Gerir a estante de trocas (livros) | | |
 | 7 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Gerir a estante de desejos (wishlist) | | |
@@ -82,8 +82,10 @@
 | 28 | Como sistema, sou capaz de identificar palavras ofensivas em comentários e apagá-los automaticamente. |
 | 29 | Como administrador, tenho acesso a um dashboard em que posso visualizar dados estatísticos gerais referentes à plataforma, tais quais números de leitores registados, número de trocas efetuadas, número de comentários, número de livros registados e avaliações efetuados, leitores com mais trocas efetuadas, leitores com mais livros na estante pessoal, leitores com mais comentários, leitores com mais avaliações e leitores com maior frequência de utilização de palavras ofensivas. |
 | 30 | Como administrador, tenho acesso a um dashboard em que posso visualizar dados estatísticos referentes aos leitores da plataforma, tais quais número de trocas efetuadas por cada leitor, número de livros registados na sua estante pessoal, número de comentários e avaliações efetuados e número de vezes que utilizou palavras ofensivas em comentários. |
-| 31 | Como administrador, posso banir um leitor da plataforma por utilizar palavras ofensivas em mais de 3 comentários. |
+| 31 | Como administrador, posso banir um leitor da plataforma. |
 | 32 | Como administrador, quero poder realizar backups do sistema regulares. |
+| 33 | Como administrador, quero receber uma notificação do banimento automático um leitor após 3 comentários ofensivos criados. |
+| 34 | Como sistema, tenho que adicionar a uma lista de banimentos os leitores já banidos. |
 
 # Tasks
 
