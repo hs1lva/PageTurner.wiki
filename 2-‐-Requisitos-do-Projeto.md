@@ -35,10 +35,6 @@
 | 30 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Dashboard para visualização de dados estatísticos específicos de cada leitor para os administradores | | |
 | 32 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Sistema | Realização de backups regulares do sistema | | |
 
-# Requisitos Funcionais
-
-(colocar aqui a tabela que está no excel quando estiver completa)
-
 # Requisitos Não Funcionais
 
 ## Requisitos Não Funcionais (RNF)
@@ -90,3 +86,7 @@
 | 30 | Como administrador, tenho acesso a um dashboard em que posso visualizar dados estatísticos referentes aos leitores da plataforma, tais quais número de trocas efetuadas por cada leitor, número de livros registados na sua estante pessoal, número de comentários e avaliações efetuados e número de vezes que utilizou palavras ofensivas em comentários. |
 | 31 | Como administrador, posso banir um leitor da plataforma por utilizar palavras ofensivas em mais de 3 comentários. |
 | 32 | Como administrador, quero poder realizar backups do sistema regulares. |
+
+# Tasks
+
+.... a fazer
