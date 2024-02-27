@@ -35,9 +35,7 @@
 | 30 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Dashboard para visualização de dados estatísticos específicos de cada leitor para os administradores | | |
 | 32 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Sistema | Realização de backups regulares do sistema | | |
 
-# Requisitos Não Funcionais
-
-## Requisitos Não Funcionais (RNF)
+# Requisitos Não Funcionais (RNF)
 
 | #   | Tipo         | Formal                                                                      | Específico                                                                                                       | Métrica que podemos utilizar                                                                                                                                                                       |
 | --- | ------------ | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
