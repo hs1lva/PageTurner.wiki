@@ -68,5 +68,6 @@ Inclui interações entre o sistema e a base de dados para deteção e remoção
 - Estante Pessoal - Uma lista de livros que o leitor cria para futuramente avaliar ou comentar.
 - Estante de Troca - Uma lista de livros que o leitor tem e está a disponibilizar para a troca.
 - Estante de Desejos - Uma lista de livros que o leitor pretende obter a partir da troca.
+- Correspondência - Uma ligação ou "match" entre um livro numa estante de troca de um leitor com um livro numa estante de desejos de outro leitor.
 - Perfil do Leitor - Uma interface que permite visualizar informações do leitor bem como as estantes dele.
 - Perfil do Livro - Uma interface de uma classe abstrata "livro" que permite visualizar todas as informações do próprio livro, comentários e avaliações dadas por diversos leitores.
