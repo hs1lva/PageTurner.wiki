@@ -32,7 +32,8 @@ Inclui interações entre o utilizador e a base de dados.
 Este processo implica a recolha e análise de dados estatísticos gerais e específicos dos leitores para fornecer insights sobre o desempenho da plataforma aos administradores e até mesmo dados estatísticos para punições.
 Inclui interações entre o sistema e a base de dados, bem como a apresentação de dados estatísticos através de um dashboard.
 
-# Product Backlog
+# Desenvolvimento de Produtos e Requisitos
+## Product Backlog
 
 | ID | Priority | As the user ... | I want ... | Estimate (hours) | Status |
 |----|----------|------------------|------------|------------------|--------|
@@ -69,7 +70,7 @@ Inclui interações entre o sistema e a base de dados, bem como a apresentação
 | 30 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Dashboard para visualização de dados estatísticos específicos de cada leitor para os administradores | | |
 | 32 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Realização de backups regulares do sistema | | |
 
-# Requisitos Não Funcionais (RNF)
+## Requisitos Não Funcionais (RNF)
 
 | #   | Tipo         | Formal                                                                      | Específico                                                                                                       | Métrica que podemos utilizar                                                                                                                                                                       |
 | --- | ------------ | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -82,7 +83,7 @@ Inclui interações entre o sistema e a base de dados, bem como a apresentação
 | 7   | Manutenibilidade | Facilitar a manutenção e evolução contínua da plataforma.                   | Código bem documentado, modularidade e boas práticas de desenvolvimento.                                         | Documentação Wiki e ficheiros de modelação em Github juntamente com o projeto. O projeto é público para aceitação de contribuições ou desenvolvimentos feitos pela comunidade.                                    |
 | 8   | Internacionalização | A plataforma deve ser projetada a ter em conta a diversidade linguística dos utilizadores. | Deve oferecer livros em vários idiomas. Listagem do número de livros por língua.                                | Análise dos idiomas disponíveis na plataforma e contagem do número de livros em cada idioma.                                                                                                       |
 
-# User Stories
+## User Stories
 
 | User Story | Descrição |
 |------------|-----------|
@@ -121,6 +122,6 @@ Inclui interações entre o sistema e a base de dados, bem como a apresentação
 | 33 | Como administrador, quero receber uma notificação do banimento automático um leitor após 3 comentários ofensivos criados. |
 | 34 | Como leitor, após banimento automático, o meu log é adicionado a uma lista de banimentos. |
 
-# Tasks
+## Tasks
 
 .... a fazer
