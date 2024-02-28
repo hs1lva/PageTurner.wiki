@@ -18,7 +18,7 @@
 | 20 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Aceitação ou rejeição de solicitação de troca de livros | | |
 | 26 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Notificações por email sobre aprovação de solicitação de troca | | |
 | 31 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Administrador | Banimento de utilizador | | |
-| 3 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Sistema | Confirmação da autenticidade do utilizador via email | | |
+| 3 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Confirmação da autenticidade do utilizador via email | | |
 | 6 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Gerir a estante de trocas (livros) | | |
 | 7 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Gerir a estante de desejos (wishlist) | | |
 | 9 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Avaliação de um livro na estante pessoal | | |
@@ -27,13 +27,13 @@
 | 16 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Pesquisa de livros nas estantes de outros leitores | | |
 | 17 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Visualização da lista de correspondências entre estantes de desejos e estantes de trocas | | |
 | 18 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Solicitação de troca de livro a partir da lista de correspondências | | |
-| 21 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Sistema | Disponibilização do meio de contato após aprovação da troca | | |
-| 22 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Sistema | Retirada dos livros das estantes de trocas e desejos após aprovação da troca | | |
+| 21 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Disponibilização do meio de contato após aprovação da troca | | |
+| 22 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Retirada dos livros das estantes de trocas e desejos após aprovação da troca | | |
 | 25 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Notificações por email sobre solicitações de troca recebidas | | |
-| 28 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Sistema | Identificação e remoção automática de comentários ofensivos | | |
+| 28 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Identificação e remoção automática de comentários ofensivos | | |
 | 29 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Dashboard para visualização de dados estatísticos gerais da plataforma para os administradores | | |
 | 30 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Dashboard para visualização de dados estatísticos específicos de cada leitor para os administradores | | |
-| 32 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Sistema | Realização de backups regulares do sistema | | |
+| 32 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Realização de backups regulares do sistema | | |
 
 # Requisitos Não Funcionais (RNF)
 
@@ -54,7 +54,7 @@
 |------------|-----------|
 | 1 | Como leitor, posso registar, alterar, remover e visualizar o meu perfil de utilizador na plataforma, mas não posso alterar o meu email de registo. |
 | 2 | Como leitor, quero poder me registar através de OAuth da Google. |
-| 3 | Como sistema, quero que, como última etapa do registo de novas contas, os leitores confirmem a sua autenticidade através de um link enviado para o email de registo. |
+| 3 | Como leitor, após a etapa do registo, tenho que confirmar a autenticidade através de um link enviado para o email de registo. |
 | 4 | Como leitor, quero conseguir alterar a minha senha de utilizador. |
 | 5 | Como leitor, quero registar, alterar, remover e visualizar um livro da minha estante pessoal. |
 | 6 | Como leitor, quero registar, alterar, remover e visualizar um livro da minha estante de trocas. |
@@ -73,19 +73,19 @@
 | 19 | Como leitor, posso solicitar a outro utilizador a troca de um livro a partir da sua estante de troca. |
 | 20 | Como leitor, posso aceitar ou não uma solicitação de troca de livros. |
 | 21 | Como leitor, após aprovação da solicitação de troca por ambos os interessados, me é disponibilizado um meio de contacto com a outra pessoa. |
-| 22 | Como sistema, após aprovação da solicitação de troca por ambos os interessados, devo retirar os livros das respetivas estantes de trocas e de desejos. |
+| 22 | Como leitor, após aprovação da solicitação de troca por ambos os interessados, será retirado os livros das respetivas estantes de trocas e de desejos. |
 | 23 | Como leitor, quero receber recomendações de livros similares que não estejam na minha estante pessoal ou na minha estante de desejos, com base nos autores, idioma, e/ou gênero dos livros contidos nestas estantes. |
 | 24 | Como leitor, quero receber notificações por email sempre que surgir uma nova correspondência de troca. |
 | 25 | Como leitor, quero receber notificações por email sempre que receber uma solicitação de troca. |
 | 26 | Como leitor, quero receber notificações por email sempre que o outro leitor aceitar a minha solicitação de troca. |
 | 27 | Como leitor, posso configurar preferências de notificação para deixar de receber um ou mais tipos de notificação. |
-| 28 | Como sistema, sou capaz de identificar palavras ofensivas em comentários e apagá-los automaticamente. |
+| 28 | Como leitor, quando introduzir um comentário ofensivo, esse mesmo comentário será eliminado automaticamente. Após três comentários eliminados automaticamente sou expulso. |
 | 29 | Como administrador, tenho acesso a um dashboard em que posso visualizar dados estatísticos gerais referentes à plataforma, tais quais números de leitores registados, número de trocas efetuadas, número de comentários, número de livros registados e avaliações efetuados, leitores com mais trocas efetuadas, leitores com mais livros na estante pessoal, leitores com mais comentários, leitores com mais avaliações e leitores com maior frequência de utilização de palavras ofensivas. |
 | 30 | Como administrador, tenho acesso a um dashboard em que posso visualizar dados estatísticos referentes aos leitores da plataforma, tais quais número de trocas efetuadas por cada leitor, número de livros registados na sua estante pessoal, número de comentários e avaliações efetuados e número de vezes que utilizou palavras ofensivas em comentários. |
 | 31 | Como administrador, posso banir um leitor da plataforma. |
 | 32 | Como administrador, quero poder realizar backups do sistema regulares. |
 | 33 | Como administrador, quero receber uma notificação do banimento automático um leitor após 3 comentários ofensivos criados. |
-| 34 | Como sistema, tenho que adicionar a uma lista de banimentos os leitores já banidos. |
+| 34 | Como leitor, após banimento automático, o meu log é adicionado a uma lista de banimentos. |
 
 # Tasks
 
