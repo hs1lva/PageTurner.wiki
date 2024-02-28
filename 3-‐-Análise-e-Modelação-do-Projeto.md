@@ -2,7 +2,13 @@
 
 ## BPMN dos principais Processos de Negócio
 
-(a fazer...)
+### Troca por correspondência a partir da Estante de Trocas:
+
+### Troca por correspondência a partir da Estante de Desejos:
+
+### Troca de Livros Direta:
+
+### Processo Remoção de Conteúdo Ofensivo (Comentários):
 
 ## Diagrama de Casos de Uso
 
