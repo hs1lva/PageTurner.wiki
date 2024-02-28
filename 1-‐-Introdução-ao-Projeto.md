@@ -40,27 +40,27 @@ O PageTurner tem como principal objetivo promover a comunidade de leitura, crian
 
 ## Principais Processos de Negócio (Não Triviais)
 
-- Troca por correspondência a partir da Estante de Trocas:
+### Troca por correspondência a partir da Estante de Trocas:
 Neste processo, um leitor insere um livro na sua estante de trocas e automaticamente é feita uma correspondência com um livro na estante de troca de outro leitor consoante aquilo que ele inseriu na sua estante de desejos.
 O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).
 
-- Troca por correspondência a partir da Estante de Desejos:
+### Troca por correspondência a partir da Estante de Desejos:
 Neste processo, um leitor insere um livro na sua estante de desejos, e se tiver livros na estante de troca, automaticamente é feita uma correspondência com um livro na estante de troca outro leitor.
 O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).
 
-- Troca de Livros Direta:
+### Troca de Livros Direta:
 Neste processo, após pesquisa por um leitor, identifica-se um livro diretamente na estante de trocas do perfil desse leitor e, se tiver livros disponíveis na minha estante de trocas, é possível enviar a solicitação de troca (outro processo de negócio).
 
-- Processo de Identificação e Remoção de Conteúdo Ofensivo:
+### Processo de Identificação e Remoção de Conteúdo Ofensivo:
 Este processo apesar de ser um delete de comentários (CRUD), envolve a deteção automática de conteúdo ofensivo, como comentários com linguagem inapropriada, pelo sistema, seguido da sua remoção. Os administradores têm acesso ao número de comentários eliminados por conteúdo ofensivo por cada leitor para possíveis medidas disciplinares. 
 Após três comentários ofensivos eliminados automaticamente, o sistema irá banir o leitor.
 Inclui interações entre o sistema e a base de dados para deteção e remoção de conteúdo, bem como entre o sistema e os administradores para análise e ação corretiva.
 
-- Sugestão de livros:
+### Sugestão de livros:
 Este processo implica uma leitura dos gostos do utilizador, analisando assim a categoria de livros que ele costuma ler, o idioma e os autores.
 Inclui interações entre o utilizador e a base de dados.
 
-- Análise de Dados Estatísticos:
+### Análise de Dados Estatísticos:
 Este processo implica a recolha e análise de dados estatísticos gerais e específicos dos leitores para fornecer insights sobre o desempenho da plataforma aos administradores e até mesmo dados estatísticos para punições.
 Inclui interações entre o sistema e a base de dados, bem como a apresentação de dados estatísticos através de um dashboard.
 
