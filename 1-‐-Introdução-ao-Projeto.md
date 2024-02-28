@@ -38,18 +38,23 @@ O PageTurner tem como principal objetivo promover a comunidade de leitura, crian
 * Incentivar a participação ativa em temas literários;
 * Transmitir uma experiência fácil e intuitiva.
 
-## Principais Processos de Negócio Não Triviais
+## Principais Processos de Negócio (Não Triviais)
 
-- Troca por Correspondência:
-Neste processo, um leitor recebe uma solicitação de troca de outro leitor da comunidade, que tem um livro disponível na sua estante de troca que corresponde a um livro desejado na estante de desejos do utilizador.
-O utilizador verifica a solicitação recebida e decide aceitar ou rejeitar a proposta de troca.
-Se o utilizador aceitar a solicitação, os livros são trocados e removidos das respetivas estantes de troca e desejos.
+- Troca por correspondência a partir da Estante de Trocas:
+Neste processo, um leitor insere um livro na sua estante de trocas e automaticamente é feita uma correspondência com um livro na estante de troca de outro leitor consoante aquilo que ele inseriu na sua estante de desejos.
+O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).
+
+- Troca por correspondência a partir da Estante de Desejos:
+Neste processo, um leitor insere um livro na sua estante de desejos, e se tiver livros na estante de troca, automaticamente é feita uma correspondência com um livro na estante de troca outro leitor.
+O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).
 
 - Troca de Livros Direta:
-Neste processo, um leitor identifica um livro na estante de trocas do perfil de outro leitor e envia diretamente a solicitação de troca.
-O utilizador propõe uma troca enviando uma solicitação ao proprietário do livro desejado, oferecendo um livro disponível na sua própria estante de trocas.
-O proprietário do livro desejado recebe a solicitação de troca e decide aceitar ou rejeitar a proposta.
-Se a solicitação for aceite, os livros são trocados e removidos das respetivas estantes de trocas e desejos.
+Neste processo, após pesquisa por um leitor, identifica-se um livro diretamente na estante de trocas do perfil desse leitor e, se tiver livros disponíveis na minha estante de trocas, é possível enviar a solicitação de troca (outro processo de negócio).
+
+- Processo de Identificação e Remoção de Conteúdo Ofensivo:
+Este processo apesar de ser um delete de comentários (CRUD), envolve a deteção automática de conteúdo ofensivo, como comentários com linguagem inapropriada, pelo sistema, seguido da sua remoção. Os administradores têm acesso ao número de comentários eliminados por conteúdo ofensivo por cada leitor para possíveis medidas disciplinares. 
+Após três comentários ofensivos eliminados automaticamente, o sistema irá banir o leitor.
+Inclui interações entre o sistema e a base de dados para deteção e remoção de conteúdo, bem como entre o sistema e os administradores para análise e ação corretiva.
 
 - Sugestão de livros:
 Este processo implica uma leitura dos gostos do utilizador, analisando assim a categoria de livros que ele costuma ler, o idioma e os autores.
@@ -58,10 +63,6 @@ Inclui interações entre o utilizador e a base de dados.
 - Análise de Dados Estatísticos:
 Este processo implica a recolha e análise de dados estatísticos gerais e específicos dos leitores para fornecer insights sobre o desempenho da plataforma aos administradores e até mesmo dados estatísticos para punições.
 Inclui interações entre o sistema e a base de dados, bem como a apresentação de dados estatísticos através de um dashboard.
-
-- Processo de Identificação e Remoção de Conteúdo Ofensivo:
-Este processo apesar de ser um delete de comentários (CRUD), envolve a deteção automática de conteúdo ofensivo, como comentários com linguagem inapropriada, pelo sistema, seguido da sua remoção. Os administradores têm acesso ao número de comentários eliminados por conteúdo ofensivo por cada leitor para possíveis medidas disciplinares. 
-Inclui interações entre o sistema e a base de dados para deteção e remoção de conteúdo, bem como entre o sistema e os administradores para análise e ação corretiva.
 
 ## Glossário do Projeto
 
