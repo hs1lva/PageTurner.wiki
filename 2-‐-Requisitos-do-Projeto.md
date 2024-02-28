@@ -4,6 +4,7 @@
 Neste processo, um leitor insere um livro na sua estante de trocas e automaticamente é feita uma correspondência com um livro na estante de troca de outro leitor consoante aquilo que ele inseriu na sua estante de desejos.
 O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).
 <span style="color:red;">Nota: BPMN deste processo de negócio não trivial na documentação de análise e modelação.</span>
+<font color="red">Nota: BPMN deste processo de negócio não trivial na documentação de análise e modelação.</font>
 
 ## Troca por correspondência a partir da Estante de Desejos:
 Neste processo, um leitor insere um livro na sua estante de desejos, e se tiver livros na estante de troca, automaticamente é feita uma correspondência com um livro na estante de troca outro leitor.
