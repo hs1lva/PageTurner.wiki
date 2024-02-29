@@ -34,4 +34,6 @@
 
 (a fazer...)
 
-# Mockups de Interface do Leitor
+# Mockups
+
+[Mockups Pageturner](https://github.com/hs1lva/PageTurner/blob/main/mockups/Mockups.pdf)
