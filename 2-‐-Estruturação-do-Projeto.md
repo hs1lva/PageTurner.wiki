@@ -103,9 +103,9 @@
 
 | User Story | Task ID | Descrição | Responsável | Esforço |
 |------------|---------|-----------|-------------|---------|
-| 1 | 35 | Implementar a funcionalidade de registo de perfil de utilizador (leitor) na plataforma. | | |
-| 1 | 36 | Implementar a funcionalidade de alteração de perfil de utilizador (leitor) na plataforma (foto de perfil, nome etc.). | | |
-| 1 | 37 | Implementar a funcionalidade de remoção de perfil de utilizador (leitor) na plataforma. | | |
+| 1 | [35]() | Implementar a funcionalidade de registo de perfil de utilizador (leitor) na plataforma. | | |
+| 1 | [36]() | Implementar a funcionalidade de alteração de perfil de utilizador (leitor) na plataforma (foto de perfil, nome etc.). | | |
+| 1 | [37]() | Implementar a funcionalidade de remoção de perfil de utilizador (leitor) na plataforma. | | |
 | 1 | 38 | Implementar a funcionalidade de visualização do perfil de utilizador (leitor) na plataforma. | | |
 | 1 | 39 | Implementar a restrição para não permitir a alteração do email de registo do utilizador (leitor). | | |
 | 2 | 40 | Implementar a integração OAuth da Google para o registo de utilizadores (leitor). | | |
