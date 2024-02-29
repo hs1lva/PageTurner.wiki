@@ -101,4 +101,63 @@
 
 ## Tasks
 
-.... a fazer
+| User Story | Task ID | Descrição | Responsável | Esforço |
+|------------|---------|-----------|-------------|---------|
+| 1 | 35 | Implementar a funcionalidade de registo de perfil de utilizador (leitor) na plataforma. | | |
+| 1 | 36 | Implementar a funcionalidade de alteração de perfil de utilizador (leitor) na plataforma (foto de perfil, nome etc.). | | |
+| 1 | 37 | Implementar a funcionalidade de remoção de perfil de utilizador (leitor) na plataforma. | | |
+| 1 | 38 | Implementar a funcionalidade de visualização do perfil de utilizador (leitor) na plataforma. | | |
+| 1 | 39 | Implementar a restrição para não permitir a alteração do email de registo do utilizador (leitor). | | |
+| 2 | 40 | Implementar a integração OAuth da Google para o registo de utilizadores (leitor). | | |
+| 3 | 41 | Implementar o envio de email de confirmação de registo para os novos utilizadores (leitor). | | |
+| 4 | 42 | Implementar a funcionalidade de alteração de senha de utilizador (leitor). | | |
+| 5 | 43 | Implementar a funcionalidade de registo de livro na estante pessoal do utilizador (leitor). | | |
+| 5 | 44 | Implementar a funcionalidade de alteração de livro na estante pessoal do utilizador (leitor). | | |
+| 5 | 45 | Implementar a funcionalidade de remoção de livro na estante pessoal do utilizador (leitor). | | |
+| 5 | 46 | Implementar a funcionalidade de visualização de livro na estante pessoal do utilizador (leitor). | | |
+| 6 | 47 | Implementar a funcionalidade de registo de livro na estante de trocas do utilizador (leitor). | | |
+| 6 | 48 | Implementar a funcionalidade de alteração de livro na estante de trocas do utilizador (leitor). | | |
+| 6 | 49 | Implementar a funcionalidade de remoção de livro na estante de trocas do utilizador (leitor). | | |
+| 6 | 50 | Implementar a funcionalidade de visualização de livro na estante de trocas do utilizador (leitor). | | |
+| 7 | 51 | Implementar a funcionalidade de registo de livro na estante de desejos do utilizador (leitor). | | |
+| 7 | 52 | Implementar a funcionalidade de alteração de livro na estante de desejos do utilizador (leitor). | | |
+| 7 | 53 | Implementar a funcionalidade de remoção de livro na estante de desejos do utilizador (leitor). | | |
+| 7 | 54 | Implementar a funcionalidade de visualização de livro na estante de desejos do utilizador (leitor). | | |
+| 8 | 55 | Implementar a funcionalidade de pesquisa e acesso ao perfil de um livro. | | |
+| 9 | 56 | Implementar a funcionalidade de registo da avaliação de um livro. | | |
+| 9 | 57 | Implementar a funcionalidade de alteração da avaliação de um livro. | | |
+| 9 | 58 | Implementar a funcionalidade de remoção da avaliação de um livro. | | |
+| 9 | 59 | Implementar a funcionalidade de visualização da avaliação de um livro. | | |
+| 10 | 60 | Implementar a funcionalidade de registo de um comentário num livro. | | |
+| 10 | 61 | Implementar a funcionalidade de alteração de um comentário num livro. | | |
+| 10 | 62 | Implementar a funcionalidade de remoção de um comentário num livro. | | |
+| 10 | 63 | Implementar a funcionalidade de visualização de um comentário num livro. | | |
+| 11 | 64 | Implementar a funcionalidade de visualização de comentários de outros leitores num livro. | | |
+| 12 | 65 | Implementar a funcionalidade de cálculo da pontuação geral de um livro com base na média das avaliações dos leitores. | | |
+| 13 | 66 | Implementar a funcionalidade de download de um livro de domínio público a partir do perfil do livro. | | |
+| 14 | 67 | Implementar a funcionalidade de pesquisa e acesso ao perfil de outro leitor. | | |
+| 15 | 68 | Implementar a funcionalidade de visualização das estantes de outros leitores. | | |
+| 16 | 69 | Implementar a funcionalidade de pesquisa de um livro nas estantes de outros leitores. | | |
+| 17 | 70 | Implementar a funcionalidade de visualização da lista de correspondências entre a estante de desejos e a estante de trocas de outro utilizador (leitor). | | |
+| 17 | 71 | Implementar algoritmo para realizar correspondências. | | |
+| 18 | 72 | Implementar a funcionalidade de solicitação de troca de um livro a partir da lista de correspondências. | | |
+| 19 | 73 | Implementar a funcionalidade de solicitação de troca de um livro a partir da estante de trocas no perfil de um leitor. | | |
+| 20 | 74 | Implementar a funcionalidade de aceitação ou recusa de uma solicitação de troca de livros. | | |
+| 21 | 75 | Implementar a funcionalidade de disponibilização de meio de contacto (email) entre os utilizadores após aprovação da solicitação de troca. | | |
+| 22 | 76 | Implementar a funcionalidade de remoção dos livros das estantes de trocas e de desejos após aprovação da solicitação de troca. | | |
+| 23 | 77 | Implementar a funcionalidade de recomendação de livros similares com base nos autores, idioma ou genero dos livros nas estantes pessoais e de desejos dos utilizadores. | | |
+| 24 | 78 | Implementar a funcionalidade de envio de notificação para o leitor por email para novas correspondências de troca. | | |
+| 25 | 79 | Implementar a funcionalidade de envio de notificação para o leitor por email para novas solicitações de troca. | | |
+| 26 | 80 | Implementar a funcionalidade de envio de notificação por email para aprovação da solicitação de troca por parte do outro utilizador. | | |
+| 27 | 81 | Implementar a funcionalidade de configuração de preferências de notificação para cada leitor. | | |
+| 28 | 82 | Implementar a funcionalidade de deteção e remoção automática de palavras ofensivas e do próprio comentário com registo em log. | | |
+| 29 | 83 | Implementar a funcionalidade de apresentação de dados estatísticos gerais no dashboard do administrador. | | |
+| 29 | 84 | Implementar importação de dados para um dashboard acerca dos users connectados na plataforma. | | |
+| 29 | 85 | Implementar importação de dados para um dashboard acerca dos users criadosna plataforma. | | |
+| 30 | 86 | Implementar a funcionalidade de apresentação de dados estatísticos individuais dos leitores no dashboard do administrador. | | |
+| 30 | 87 | Implementar uma funcionalidade de pesquisa para encontrar um utilizador (leitor). | | |
+| 30 | 88 | Implementar uma forma de visualizar dados inseridos na plataforma pelo utilizador (leitor) após a pesquisa, numero comentarios apagados automaticamente, numero de comentários feitos, numero de avaliações feitas e numero de livros inseridos na estante pessoal. | | |
+| 31 | 89 | Implementar a funcionalidade de banimento de leitores que utilizarem palavras ofensivas em mais de 3 comentários. | | |
+| 32 | 90 | Implementar a funcionalidade de realização de backups regulares do sistema. | | |
+| 33 | 91 | Impementar um sistema que uma notifica o administrador acerca do banimento automático um leitor após 3 comentários ofensivos criados. | | |
+| 34 | 92 | Implementar uma lista de banimentos dos leitores que são banidos da plataforma. | | |
