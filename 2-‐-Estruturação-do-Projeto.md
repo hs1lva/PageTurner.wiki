@@ -10,19 +10,19 @@ O utilizador pode eventualmente depois enviar uma solicitação de troca a outro
 Neste processo, um leitor insere um livro na sua estante de desejos, e se tiver livros na estante de troca, automaticamente é feita uma correspondência com um livro na estante de troca outro leitor.
 O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).
 
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) BPMN deste processo de negócio não trivial na documentação de análise e modelação.
+[BPMN deste processo de negócio não trivial.](https://github.com/hs1lva/PageTurner/wiki/3-%E2%80%90-An%C3%A1lise-e-Modela%C3%A7%C3%A3o-do-Projeto#troca-por-correspond%C3%AAncia-a-partir-da-estante-de-desejos)
 
 ## Troca de Livros Direta:
 Neste processo, após pesquisa por um leitor, identifica-se um livro diretamente na estante de trocas do perfil desse leitor e, se tiver livros disponíveis na minha estante de trocas, é possível enviar a solicitação de troca (outro processo de negócio).
 
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) BPMN deste processo de negócio não trivial na documentação de análise e modelação.
+[BPMN deste processo de negócio não trivial.](https://github.com/hs1lva/PageTurner/wiki/3-%E2%80%90-An%C3%A1lise-e-Modela%C3%A7%C3%A3o-do-Projeto#troca-de-livros-direta)
 
 ## Processo Remoção de Conteúdo Ofensivo (Comentários):
 Este processo apesar de ser um delete de comentários (CRUD), envolve a deteção automática de conteúdo ofensivo, como comentários com linguagem inapropriada, pelo sistema, seguido da sua remoção. Os administradores têm acesso ao número de comentários eliminados por conteúdo ofensivo por cada leitor para possíveis medidas disciplinares. 
 Após três comentários ofensivos eliminados automaticamente, o sistema irá banir o leitor.
 Inclui interações entre o sistema e a base de dados para deteção e remoção de conteúdo, bem como entre o sistema e os administradores para análise e ação corretiva.
 
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) BPMN deste processo de negócio não trivial na documentação de análise e modelação.
+[BPMN deste processo de negócio não trivial.](https://github.com/hs1lva/PageTurner/wiki/3-%E2%80%90-An%C3%A1lise-e-Modela%C3%A7%C3%A3o-do-Projeto#processo-remo%C3%A7%C3%A3o-de-conte%C3%BAdo-ofensivo-coment%C3%A1rios)
 
 ## Sugestão de livros:
 Este processo implica uma leitura dos gostos do utilizador, analisando assim a categoria de livros que ele costuma ler, o idioma e os autores.
