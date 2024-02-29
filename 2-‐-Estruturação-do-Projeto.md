@@ -1,6 +1,6 @@
 # Principais Processos de Negócio (Não Triviais)
-
-- **Troca por correspondência a partir da Estante de Trocas:**
+|----|
+| **Troca por correspondência a partir da Estante de Trocas:** |
 
 Neste processo, um leitor insere um livro na sua estante de trocas e automaticamente é feita uma correspondência com um livro na estante de troca de outro leitor consoante aquilo que ele inseriu na sua estante de desejos.
 O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).
