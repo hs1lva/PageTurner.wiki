@@ -33,7 +33,3 @@
 ## Diagrama de Sequência
 
 (a fazer...)
-
-# Mockups
-
-[Mockups Pageturner](https://github.com/hs1lva/PageTurner/blob/main/mockups/Mockups.pdf)
