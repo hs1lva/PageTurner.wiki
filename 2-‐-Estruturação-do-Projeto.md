@@ -1,4 +1,6 @@
-| Principais Processos de Negócio (Não Triviais) |
+# Principais Processos de Negócio (Não Triviais)
+
+| |
 |----------|
 | **Troca por correspondência a partir da Estante de Trocas:**<br>Neste processo, um leitor insere um livro na sua estante de trocas e automaticamente é feita uma correspondência com um livro na estante de troca de outro leitor consoante aquilo que ele inseriu na sua estante de desejos. O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).<br>[BPMN deste processo de negócio não trivial.](https://github.com/hs1lva/PageTurner/wiki/3-%E2%80%90-An%C3%A1lise-e-Modela%C3%A7%C3%A3o-do-Projeto#troca-por-correspond%C3%AAncia-a-partir-da-estante-de-trocas) |
 | **Troca por correspondência a partir da Estante de Desejos:**<br>Neste processo, um leitor insere um livro na sua estante de desejos, e se tiver livros na estante de troca, automaticamente é feita uma correspondência com um livro na estante de troca outro leitor. O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).<br>[BPMN deste processo de negócio não trivial.](https://github.com/hs1lva/PageTurner/wiki/3-%E2%80%90-An%C3%A1lise-e-Modela%C3%A7%C3%A3o-do-Projeto#troca-por-correspond%C3%AAncia-a-partir-da-estante-de-desejos) |
