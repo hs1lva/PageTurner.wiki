@@ -4,8 +4,7 @@
 Neste processo, um leitor insere um livro na sua estante de trocas e automaticamente é feita uma correspondência com um livro na estante de troca de outro leitor consoante aquilo que ele inseriu na sua estante de desejos.
 O utilizador pode eventualmente depois enviar uma solicitação de troca a outro leitor (outro processo de negócio).
 
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) BPMN deste processo de negócio não trivial na documentação de análise e modelação.
-[Texto do Link](https://github.com/hs1lva/PageTurner/wiki/3-%E2%80%90-An%C3%A1lise-e-Modela%C3%A7%C3%A3o-do-Projeto#troca-por-correspond%C3%AAncia-a-partir-da-estante-de-trocas)
+[BPMN deste processo de negócio não trivial.](https://github.com/hs1lva/PageTurner/wiki/3-%E2%80%90-An%C3%A1lise-e-Modela%C3%A7%C3%A3o-do-Projeto#troca-por-correspond%C3%AAncia-a-partir-da-estante-de-trocas)
 
 ## Troca por correspondência a partir da Estante de Desejos:
 Neste processo, um leitor insere um livro na sua estante de desejos, e se tiver livros na estante de troca, automaticamente é feita uma correspondência com um livro na estante de troca outro leitor.
