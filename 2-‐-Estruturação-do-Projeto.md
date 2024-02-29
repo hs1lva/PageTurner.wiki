@@ -9,6 +9,10 @@
 | - **Sugestão de livros:**<br>Este processo implica uma leitura dos gostos do utilizador, analisando assim a categoria de livros que ele costuma ler, o idioma e os autores. Inclui interações entre o utilizador e a base de dados. |
 | - **Análise de Dados Estatísticos:**<br>Este processo implica a recolha e análise de dados estatísticos gerais e específicos dos leitores para fornecer insights sobre o desempenho da plataforma aos administradores e até mesmo dados estatísticos para punições. Inclui interações entre o sistema e a base de dados, bem como a apresentação de dados estatísticos através de um dashboard. |
 
+# Mockups
+
+[Mockups Pageturner](https://github.com/hs1lva/PageTurner/blob/main/mockups/Mockups.pdf)
+
 # Desenvolvimento de Produtos e Requisitos
 ## Product Backlog
 
