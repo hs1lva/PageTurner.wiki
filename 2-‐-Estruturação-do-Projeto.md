@@ -29,7 +29,7 @@
 | 27 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Configuração de preferências de notificação | | |
 | 2 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Registo através de OAuth da Google | | |
 | 4 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Alteração da senha da conta do leitor | | |
-| 13 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Download de livros de domínio público | | |
+| 13 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Download de livros em domínio público | | |
 | 19 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Solicitação de troca de livro a partir da estante de trocas | | |
 | 20 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Aceitação ou rejeição de solicitação de troca de livros | | |
 | 26 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Notificações por email sobre aprovação de solicitação de troca | | |
