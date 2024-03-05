@@ -35,7 +35,7 @@
 ### Diagrama Sequencia AddBook
 ![Diagrama Sequencia AddBook](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/AddBook.png)
 
-### Diagrama Sequencia AddToPersonal
+### Diagrama Sequencia AddToTradelistFromPersonal
 ![Diagrama Sequencia AddToPersonal](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/AddToPersonal.png)
 
 ### Diagrama Sequencia AddToWishlist
