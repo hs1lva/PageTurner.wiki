@@ -107,61 +107,61 @@
 
 | User Story | Task ID | Descrição | Responsável | Esforço |
 |------------|---------|-----------|-------------|---------|
-| 1 | [35]() | Implementar a funcionalidade de registo de perfil de utilizador (leitor) na plataforma. | Julia Doria Rodrigues | 5 |
-| 1 | [36]() | Implementar a funcionalidade de alteração de perfil de utilizador (leitor) na plataforma (foto de perfil, nome etc.). | Julia Doria Rodrigues | 5 |
-| 1 | [37]() | Implementar a funcionalidade de remoção de perfil de utilizador (leitor) na plataforma. | Julia Doria Rodrigues | 3 |
-| 1 | [38]() | Implementar a funcionalidade de visualização do perfil de utilizador (leitor) na plataforma. | Julia Doria Rodrigues | 4 |
-| 1 | [39]() | Implementar a restrição para não permitir a alteração do email de registo do utilizador (leitor). | Julia Doria Rodrigues | 3 |
-| 2 | [40]() | Implementar a integração OAuth da Google para o registo de utilizadores (leitor). | Hugo Daniel Neves Poças | 5 |
-| 3 | [41]() | Implementar o envio de email de confirmação de registo para os novos utilizadores (leitor). | Hugo Daniel Neves Poças | 4 |
-| 4 | [42]() | Implementar a funcionalidade de alteração de senha de utilizador (leitor). | Hugo Daniel Neves Poças | 4 |
-| 5 | [43]() | Implementar a funcionalidade de registo de livro na estante pessoal do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 5 |
-| 5 | [44]() | Implementar a funcionalidade de alteração de livro na estante pessoal do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 4 |
-| 5 | [45]() | Implementar a funcionalidade de remoção de livro na estante pessoal do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 3 |
-| 5 | [46]() | Implementar a funcionalidade de visualização de livro na estante pessoal do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 3 |
-| 6 | [47]() | Implementar a funcionalidade de registo de livro na estante de trocas do utilizador (leitor). | Julia Doria Rodrigues | 5 |
-| 6 | [48]() | Implementar a funcionalidade de alteração de livro na estante de trocas do utilizador (leitor). | Julia Doria Rodrigues | 4 |
-| 6 | [49]() | Implementar a funcionalidade de remoção de livro na estante de trocas do utilizador (leitor). | Julia Doria Rodrigues | 3 |
-| 6 | [50]() | Implementar a funcionalidade de visualização de livro na estante de trocas do utilizador (leitor). | Julia Doria Rodrigues | 3 |
-| 7 | [51]() | Implementar a funcionalidade de registo de livro na estante de desejos do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 5 |
-| 7 | [52]() | Implementar a funcionalidade de alteração de livro na estante de desejos do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 4 |
-| 7 | [53]() | Implementar a funcionalidade de remoção de livro na estante de desejos do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 3 |
-| 7 | [54]() | Implementar a funcionalidade de visualização de livro na estante de desejos do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 3 |
-| 8 | [55]() | Implementar a funcionalidade de pesquisa e acesso ao perfil de um livro. | Hugo Daniel Neves Poças | 5 |
-| 9 | [56]() | Implementar a funcionalidade de registo da avaliação de um livro. | Julia Doria Rodrigues | 5 |
-| 9 | [57]() | Implementar a funcionalidade de alteração da avaliação de um livro. | Julia Doria Rodrigues | 4 |
-| 9 | [58]() | Implementar a funcionalidade de remoção da avaliação de um livro. | Julia Doria Rodrigues | 3 |
-| 9 | [59]() | Implementar a funcionalidade de visualização da avaliação de um livro. | Julia Doria Rodrigues | 3 |
-| 10 | [60]() | Implementar a funcionalidade de registo de um comentário num livro. | Arthur Fellipe Cerqueira Gomes | 5 |
-| 10 | [61]() | Implementar a funcionalidade de alteração de um comentário num livro. | Arthur Fellipe Cerqueira Gomes | 4 |
-| 10 | [62]() | Implementar a funcionalidade de remoção de um comentário num livro. | Arthur Fellipe Cerqueira Gomes | 3 |
-| 10 | [63]() | Implementar a funcionalidade de visualização de um comentário num livro. | Arthur Fellipe Cerqueira Gomes | 3 |
-| 11 | [64]() | Implementar a funcionalidade de visualização de comentários de outros leitores num livro. | Hugo Daniel Neves Poças | 4 |
-| 12 | [65]() | Implementar a funcionalidade de cálculo da pontuação geral de um livro com base na média das avaliações dos leitores. | Hugo Daniel Neves Poças | 5 |
-| 13 | [66]() | Implementar a funcionalidade de download de um livro de domínio público a partir do perfil do livro. | Hugo Daniel Neves Poças | 5 |
-| 14 | [67]() | Implementar a funcionalidade de pesquisa e acesso ao perfil de outro leitor. | Julia Doria Rodrigues | 4 |
-| 15 | [68]() | Implementar a funcionalidade de visualização das estantes de outros leitores. | Julia Doria Rodrigues | 4 |
-| 16 | [69]() | Implementar a funcionalidade de pesquisa de um livro nas estantes de outros leitores. | Julia Doria Rodrigues | 4 |
-| 17 | [70]() | Implementar a funcionalidade de visualização da lista de correspondências entre a estante de desejos e a estante de trocas de outro utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 5 |
-| 17 | [71]() | Implementar algoritmo para realizar correspondências. | Arthur Fellipe Cerqueira Gomes | 5 |
-| 18 | [72]() | Implementar a funcionalidade de solicitação de troca de um livro a partir da lista de correspondências. | Hugo Daniel Neves Poças | 5 |
-| 19 | [73]() | Implementar a funcionalidade de solicitação de troca de um livro a partir da estante de trocas no perfil de um leitor. | Hugo Daniel Neves Poças | 5 |
-| 20 | [74]() | Implementar a funcionalidade de aceitação ou recusa de uma solicitação de troca de livros. | Hugo Daniel Neves Poças | 5 |
-| 21 | [75]() | Implementar a funcionalidade de disponibilização de meio de contacto (email) entre os utilizadores após aprovação da solicitação de troca. | Julia Doria Rodrigues | 5 |
-| 22 | [76]() | Implementar a funcionalidade de remoção dos livros das estantes de trocas e de desejos após aprovação da solicitação de troca. | Julia Doria Rodrigues | 5 |
-| 23 | [77]() | Implementar a funcionalidade de recomendação de livros similares com base nos autores, idioma ou genero dos livros nas estantes pessoais e de desejos dos utilizadores. | Julia Doria Rodrigues | 5 |
-| 24 | [78]() | Implementar a funcionalidade de envio de notificação para o leitor por email para novas correspondências de troca. | Arthur Fellipe Cerqueira Gomes | 5 |
-| 25 | [79]() | Implementar a funcionalidade de envio de notificação para o leitor por email para novas solicitações de troca. | Arthur Fellipe Cerqueira Gomes | 5 |
-| 26 | [80]() | Implementar a funcionalidade de envio de notificação por email para aprovação da solicitação de troca por parte do outro utilizador. | Arthur Fellipe Cerqueira Gomes | 5 |
-| 27 | [81]() | Implementar a funcionalidade de configuração de preferências de notificação para cada leitor. | Arthur Fellipe Cerqueira Gomes | 4 |
-| 28 | [82]() | Implementar a funcionalidade de deteção e remoção automática de palavras ofensivas e do próprio comentário com registo em log. | Julia Doria Rodrigues | 5 |
-| 29 | [83]() | Implementar a funcionalidade de apresentação de dados estatísticos gerais no dashboard do administrador. | Hugo Daniel Neves Poças | 5 |
-| 29 | [84]() | Implementar importação de dados para um dashboard acerca dos users connectados na plataforma. | Hugo Daniel Neves Poças | 3 |
-| 29 | [85]() | Implementar importação de dados para um dashboard acerca dos users criadosna plataforma. | Hugo Daniel Neves Poças | 3 |
-| 30 | [86]() | Implementar a funcionalidade de apresentação de dados estatísticos individuais dos leitores no dashboard do administrador. | Arthur Fellipe Cerqueira Gomes | 5 |
-| 30 | [87]() | Implementar uma funcionalidade de pesquisa para encontrar um utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 4 |
-| 30 | [88]() | Implementar uma forma de visualizar dados inseridos na plataforma pelo utilizador (leitor) após a pesquisa, numero comentarios apagados automaticamente, numero de comentários feitos, numero de avaliações feitas e numero de livros inseridos na estante pessoal. | Arthur Fellipe Cerqueira Gomes | 5 |
-| 31 | [89]() | Implementar a funcionalidade de banimento de leitores que utilizarem palavras ofensivas em mais de 3 comentários. | Julia Doria Rodrigues | 5 |
-| 32 | [90]() | Implementar a funcionalidade de realização de backups regulares do sistema. | Julia Doria Rodrigues | 3 |
-| 33 | [91]() | Implementar um sistema que uma notifica o administrador acerca do banimento automático um leitor após 3 comentários ofensivos criados. | Julia Doria Rodrigues | 5 |
-| 34 | [92]() | Implementar uma lista de banimentos dos leitores que são banidos da plataforma. | Julia Doria Rodrigues | 4 |
+| 1 | [36](https://github.com/hs1lva/PageTurner/issues/36) | Implementar a funcionalidade de registo de perfil de utilizador (leitor) na plataforma. | Julia Doria Rodrigues | 5 |
+| 1 | [37](https://github.com/hs1lva/PageTurner/issues/37) | Implementar a funcionalidade de alteração de perfil de utilizador (leitor) na plataforma (foto de perfil, nome etc.). | Julia Doria Rodrigues | 5 |
+| 1 | [38](https://github.com/hs1lva/PageTurner/issues/38) | Implementar a funcionalidade de remoção de perfil de utilizador (leitor) na plataforma. | Julia Doria Rodrigues | 3 |
+| 1 | [39](https://github.com/hs1lva/PageTurner/issues/39) | Implementar a funcionalidade de visualização do perfil de utilizador (leitor) na plataforma. | Julia Doria Rodrigues | 4 |
+| 1 | [40](https://github.com/hs1lva/PageTurner/issues/40) | Implementar a restrição para não permitir a alteração do email de registo do utilizador (leitor). | Julia Doria Rodrigues | 3 |
+| 2 | [41](https://github.com/hs1lva/PageTurner/issues/41) | Implementar a integração OAuth da Google para o registo de utilizadores (leitor). | Hugo Daniel Neves Poças | 5 |
+| 3 | [42](https://github.com/hs1lva/PageTurner/issues/42) | Implementar o envio de email de confirmação de registo para os novos utilizadores (leitor). | Hugo Daniel Neves Poças | 4 |
+| 4 | [43](https://github.com/hs1lva/PageTurner/issues/43) | Implementar a funcionalidade de alteração de senha de utilizador (leitor). | Hugo Daniel Neves Poças | 4 |
+| 5 | [44](https://github.com/hs1lva/PageTurner/issues/44) | Implementar a funcionalidade de registo de livro na estante pessoal do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 5 |
+| 5 | [45](https://github.com/hs1lva/PageTurner/issues/45) | Implementar a funcionalidade de alteração de livro na estante pessoal do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 4 |
+| 5 | [46](https://github.com/hs1lva/PageTurner/issues/46) | Implementar a funcionalidade de visualização de livro na estante pessoal do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 3 |
+| 6 | [47](https://github.com/hs1lva/PageTurner/issues/47) | Implementar a funcionalidade de registo de livro na estante de trocas do utilizador (leitor). | Julia Doria Rodrigues | 5 |
+| 6 | [48](https://github.com/hs1lva/PageTurner/issues/48) | Implementar a funcionalidade de alteração de livro na estante de trocas do utilizador (leitor). | Julia Doria Rodrigues | 4 |
+| 6 | [49](https://github.com/hs1lva/PageTurner/issues/49) | Implementar a funcionalidade de remoção de livro na estante de trocas do utilizador (leitor). | Julia Doria Rodrigues | 3 |
+| 6 | [50](https://github.com/hs1lva/PageTurner/issues/50) | Implementar a funcionalidade de visualização de livro na estante de trocas do utilizador (leitor). | Julia Doria Rodrigues | 3 |
+| 7 | [51](https://github.com/hs1lva/PageTurner/issues/51) | Implementar a funcionalidade de registo de livro na estante de desejos do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 5 |
+| 7 | [52](https://github.com/hs1lva/PageTurner/issues/52) | Implementar a funcionalidade de alteração de livro na estante de desejos do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 4 |
+| 7 | [53](https://github.com/hs1lva/PageTurner/issues/53) | Implementar a funcionalidade de remoção de livro na estante de desejos do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 3 |
+| 7 | [54](https://github.com/hs1lva/PageTurner/issues/54) | Implementar a funcionalidade de visualização de livro na estante de desejos do utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 3 |
+| 8 | [55](https://github.com/hs1lva/PageTurner/issues/55) | Implementar a funcionalidade de pesquisa e acesso ao perfil de um livro. | Hugo Daniel Neves Poças | 5 |
+| 9 | [56](https://github.com/hs1lva/PageTurner/issues/56) | Implementar a funcionalidade de registo da avaliação de um livro. | Julia Doria Rodrigues | 5 |
+| 9 | [57](https://github.com/hs1lva/PageTurner/issues/57) | Implementar a funcionalidade de alteração da avaliação de um livro. | Julia Doria Rodrigues | 4 |
+| 9 | [58](https://github.com/hs1lva/PageTurner/issues/58) | Implementar a funcionalidade de remoção da avaliação de um livro. | Julia Doria Rodrigues | 3 |
+| 9 | [59](https://github.com/hs1lva/PageTurner/issues/59) | Implementar a funcionalidade de visualização da avaliação de um livro. | Julia Doria Rodrigues | 3 |
+| 10 | [60](https://github.com/hs1lva/PageTurner/issues/60) | Implementar a funcionalidade de registo de um comentário num livro. | Arthur Fellipe Cerqueira Gomes | 5 |
+| 10 | [61](https://github.com/hs1lva/PageTurner/issues/61) | Implementar a funcionalidade de alteração de um comentário num livro. | Arthur Fellipe Cerqueira Gomes | 4 |
+| 10 | [62](https://github.com/hs1lva/PageTurner/issues/62) | Implementar a funcionalidade de remoção de um comentário num livro. | Arthur Fellipe Cerqueira Gomes | 3 |
+| 10 | [63](https://github.com/hs1lva/PageTurner/issues/63) | Implementar a funcionalidade de visualização de um comentário num livro. | Arthur Fellipe Cerqueira Gomes | 3 |
+| 11 | [64](https://github.com/hs1lva/PageTurner/issues/64) | Implementar a funcionalidade de visualização de comentários de outros leitores num livro. | Hugo Daniel Neves Poças | 4 |
+| 12 | [65](https://github.com/hs1lva/PageTurner/issues/65) | Implementar a funcionalidade de cálculo da pontuação geral de um livro com base na média das avaliações dos leitores. | Hugo Daniel Neves Poças | 5 |
+| 13 | [66](https://github.com/hs1lva/PageTurner/issues/66) | Implementar a funcionalidade de download de um livro de domínio público a partir do perfil do livro. | Hugo Daniel Neves Poças | 5 |
+| 14 | [67](https://github.com/hs1lva/PageTurner/issues/67) | Implementar a funcionalidade de pesquisa e acesso ao perfil de outro leitor. | Julia Doria Rodrigues | 4 |
+| 15 | [68](https://github.com/hs1lva/PageTurner/issues/68) | Implementar a funcionalidade de visualização das estantes de outros leitores. | Julia Doria Rodrigues | 4 |
+| 16 | [69](https://github.com/hs1lva/PageTurner/issues/69) | Implementar a funcionalidade de pesquisa de um livro nas estantes de outros leitores. | Julia Doria Rodrigues | 4 |
+| 17 | [70](https://github.com/hs1lva/PageTurner/issues/70) | Implementar a funcionalidade de visualização da lista de correspondências entre a estante de desejos e a estante de trocas de outro utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 5 |
+| 17 | [71](https://github.com/hs1lva/PageTurner/issues/71) | Implementar algoritmo para realizar correspondências. | Arthur Fellipe Cerqueira Gomes | 5 |
+| 18 | [72](https://github.com/hs1lva/PageTurner/issues/72) | Implementar a funcionalidade de solicitação de troca de um livro a partir da lista de correspondências. | Hugo Daniel Neves Poças | 5 |
+| 19 | [73](https://github.com/hs1lva/PageTurner/issues/73) | Implementar a funcionalidade de solicitação de troca de um livro a partir da estante de trocas no perfil de um leitor. | Hugo Daniel Neves Poças | 5 |
+| 20 | [74](https://github.com/hs1lva/PageTurner/issues/74) | Implementar a funcionalidade de aceitação ou recusa de uma solicitação de troca de livros. | Hugo Daniel Neves Poças | 5 |
+| 21 | [75](https://github.com/hs1lva/PageTurner/issues/75) | Implementar a funcionalidade de disponibilização de meio de contacto (email) entre os utilizadores após aprovação da solicitação de troca. | Julia Doria Rodrigues | 5 |
+| 22 | [76](https://github.com/hs1lva/PageTurner/issues/76) | Implementar a funcionalidade de remoção dos livros das estantes de trocas e de desejos após aprovação da solicitação de troca. | Julia Doria Rodrigues | 5 |
+| 23 | [77](https://github.com/hs1lva/PageTurner/issues/77) | Implementar a funcionalidade de recomendação de livros similares com base nos autores, idioma ou genero dos livros nas estantes pessoais e de desejos dos utilizadores. | Julia Doria Rodrigues | 5 |
+| 24 | [78](https://github.com/hs1lva/PageTurner/issues/78) | Implementar a funcionalidade de envio de notificação para o leitor por email para novas correspondências de troca. | Arthur Fellipe Cerqueira Gomes | 5 |
+| 25 | [79](https://github.com/hs1lva/PageTurner/issues/79) | Implementar a funcionalidade de envio de notificação para o leitor por email para novas solicitações de troca. | Arthur Fellipe Cerqueira Gomes | 5 |
+| 26 | [80](https://github.com/hs1lva/PageTurner/issues/80) | Implementar a funcionalidade de envio de notificação por email para aprovação da solicitação de troca por parte do outro utilizador. | Arthur Fellipe Cerqueira Gomes | 5 |
+| 27 | [81](https://github.com/hs1lva/PageTurner/issues/81) | Implementar a funcionalidade de configuração de preferências de notificação para cada leitor. | Arthur Fellipe Cerqueira Gomes | 4 |
+| 28 | [82](https://github.com/hs1lva/PageTurner/issues/82) | Implementar a funcionalidade de deteção e remoção automática de palavras ofensivas e do próprio comentário com registo em log. | Julia Doria Rodrigues | 5 |
+| 29 | [83](https://github.com/hs1lva/PageTurner/issues/83) | Implementar a funcionalidade de apresentação de dados estatísticos gerais no dashboard do administrador. | Hugo Daniel Neves Poças | 5 |
+| 29 | [84](https://github.com/hs1lva/PageTurner/issues/84) | Implementar importação de dados para um dashboard acerca dos users connectados na plataforma. | Hugo Daniel Neves Poças | 3 |
+| 29 | [85](https://github.com/hs1lva/PageTurner/issues/85) | Implementar importação de dados para um dashboard acerca dos users criados na plataforma. | Hugo Daniel Neves Poças | 3 |
+| 30 | [86](https://github.com/hs1lva/PageTurner/issues/86) | Implementar a funcionalidade de apresentação de dados estatísticos individuais dos leitores no dashboard do administrador. | Arthur Fellipe Cerqueira Gomes | 5 |
+| 30 | [87](https://github.com/hs1lva/PageTurner/issues/87) | Implementar uma funcionalidade de pesquisa para encontrar um utilizador (leitor). | Arthur Fellipe Cerqueira Gomes | 4 |
+| 30 | [88](https://github.com/hs1lva/PageTurner/issues/88) | Implementar uma forma de visualizar dados inseridos na plataforma pelo utilizador (leitor) após a pesquisa, numero comentarios apagados automaticamente, numero de comentários feitos, numero de avaliações feitas e numero de livros inseridos na estante pessoal. | Arthur Fellipe Cerqueira Gomes | 5 |
+| 31 | [89](https://github.com/hs1lva/PageTurner/issues/89) | Implementar a funcionalidade de banimento de leitores que utilizarem palavras ofensivas em mais de 3 comentários. | Julia Doria Rodrigues | 5 |
+| 32 | [90](https://github.com/hs1lva/PageTurner/issues/90) | Implementar a funcionalidade de realização de backups regulares do sistema. | Julia Doria Rodrigues | 3 |
+| 33 | [91](https://github.com/hs1lva/PageTurner/issues/91) | Implementar um sistema que uma notifica o administrador acerca do banimento automático um leitor após 3 comentários ofensivos criados. | Julia Doria Rodrigues | 5 |
+| 34 | [92](https://github.com/hs1lva/PageTurner/issues/92) | Implementar uma lista de banimentos dos leitores que são banidos da plataforma. | Julia Doria Rodrigues | 4 |
+| 34 | [93]() | Implementar uma lista de banimentos dos leitores que são banidos da plataforma. | Julia Doria Rodrigues | 4 |
