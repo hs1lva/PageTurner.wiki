@@ -163,5 +163,5 @@
 | 30 | [88]() | Implementar uma forma de visualizar dados inseridos na plataforma pelo utilizador (leitor) após a pesquisa, numero comentarios apagados automaticamente, numero de comentários feitos, numero de avaliações feitas e numero de livros inseridos na estante pessoal. | Arthur Fellipe Cerqueira Gomes | 5 |
 | 31 | [89]() | Implementar a funcionalidade de banimento de leitores que utilizarem palavras ofensivas em mais de 3 comentários. | Julia Doria Rodrigues | 5 |
 | 32 | [90]() | Implementar a funcionalidade de realização de backups regulares do sistema. | Julia Doria Rodrigues | 3 |
-| 33 | [91]() | Impementar um sistema que uma notifica o administrador acerca do banimento automático um leitor após 3 comentários ofensivos criados. | Julia Doria Rodrigues | 5 |
+| 33 | [91]() | Implementar um sistema que uma notifica o administrador acerca do banimento automático um leitor após 3 comentários ofensivos criados. | Julia Doria Rodrigues | 5 |
 | 34 | [92]() | Implementar uma lista de banimentos dos leitores que são banidos da plataforma. | Julia Doria Rodrigues | 4 |
