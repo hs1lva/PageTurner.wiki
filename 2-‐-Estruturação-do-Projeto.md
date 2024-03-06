@@ -18,38 +18,38 @@
 
 | ID | Priority | As the user ... | I want ... | Estimate (hours) | Status |
 |----|----------|------------------|------------|------------------|--------|
-| 1 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Registo, alteração, remoção e visualização do perfil do leitor | | |
-| 5 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Gestão da estante pessoal (livros) | | |
-| 8 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Pesquisa e acesso ao perfil de um livro | | |
-| 10 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Comentário sobre um livro na estante pessoal | | |
-| 11 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Visualização de comentários de outros leitores sobre um livro | | |
-| 12 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Visualização da pontuação geral (avaliação) de um livro | | |
-| 23 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Recomendação de livros similares com base nos interesses do leitor | | |
-| 24 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Notificações por email sobre novas correspondências de troca | | |
-| 27 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Configuração de preferências de notificação | | |
-| 2 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Registo através de OAuth da Google | | |
-| 4 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Alteração da senha da conta do leitor | | |
-| 13 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Download de livros em domínio público | | |
-| 19 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Solicitação de troca de livro a partir da estante de trocas | | |
-| 20 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Aceitação ou rejeição de solicitação de troca de livros | | |
-| 26 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Notificações por email sobre aprovação de solicitação de troca | | |
-| 31 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Administrador | Banimento de utilizador | | |
-| 3 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Confirmação da autenticidade do utilizador via email | | |
-| 6 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Gerir a estante de trocas (livros) | | |
-| 7 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Gerir a estante de desejos (wishlist) | | |
-| 9 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Avaliação de um livro na estante pessoal | | |
-| 14 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Pesquisa e acesso ao perfil de outro leitor | | |
-| 15 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Visualização das estantes de outros leitores | | |
-| 16 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Pesquisa de livros nas estantes de outros leitores | | |
-| 17 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Visualização da lista de correspondências entre estantes de desejos e estantes de trocas | | |
-| 18 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Solicitação de troca de livro a partir da lista de correspondências | | |
-| 21 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Disponibilização do meio de contato após aprovação da troca | | |
-| 22 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Retirada dos livros das estantes de trocas e desejos após aprovação da troca | | |
-| 25 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Notificações por email sobre solicitações de troca recebidas | | |
-| 28 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Identificação e remoção automática de comentários ofensivos | | |
-| 29 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Dashboard para visualização de dados estatísticos gerais da plataforma para os administradores | | |
-| 30 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Dashboard para visualização de dados estatísticos específicos de cada leitor para os administradores | | |
-| 32 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Realização de backups regulares do sistema | | |
+| 1 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Registo, alteração, remoção e visualização do perfil do leitor | 1 | Para fazer |
+| 5 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Gestão da estante pessoal (livros) | 3 | Para fazer |
+| 8 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Pesquisa e acesso ao perfil de um livro | 1 | Para fazer |
+| 10 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Comentário sobre um livro na estante pessoal | 2 | |
+| 11 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Visualização de comentários de outros leitores sobre um livro | 1 | Para fazer |
+| 12 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Visualização da pontuação geral (avaliação) de um livro | 1 | Para fazer |
+| 23 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Recomendação de livros similares com base nos interesses do leitor | 3 | Para fazer |
+| 24 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Notificações por email sobre novas correspondências de troca | 1 | Para fazer |
+| 27 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Configuração de preferências de notificação | 1 | Para fazer |
+| 2 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Registo através de OAuth da Google | 1 | Para fazer |
+| 4 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Alteração da senha da conta do leitor | 1 | Para fazer |
+| 13 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Download de livros em domínio público | 1 | Para fazer |
+| 19 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Solicitação de troca de livro a partir da estante de trocas | 1 | Para fazer |
+| 20 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Aceitação ou rejeição de solicitação de troca de livros | 1 | Para fazer |
+| 26 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Leitor | Notificações por email sobre aprovação de solicitação de troca | 1 | Para fazer |
+| 31 | ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Média | Administrador | Banimento de utilizador | 1 | Para fazer |
+| 3 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Confirmação da autenticidade do utilizador via email | 1 | Para fazer |
+| 6 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Gerir a estante de trocas (livros) | 3 | Para fazer |
+| 7 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Gerir a estante de desejos (wishlist) | 3 | Para fazer |
+| 9 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Avaliação de um livro na estante pessoal | 2 | Para fazer |
+| 14 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Pesquisa e acesso ao perfil de outro leitor | 1 | Para fazer |
+| 15 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Visualização das estantes de outros leitores | 1 | Para fazer |
+| 16 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Pesquisa de livros nas estantes de outros leitores | 1 | Para fazer |
+| 17 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Visualização da lista de correspondências entre estantes de desejos e estantes de trocas | 1 | Para fazer |
+| 18 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Solicitação de troca de livro a partir da lista de correspondências | 1 | Para fazer |
+| 21 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Disponibilização do meio de contato após aprovação da troca | 1 | Para fazer |
+| 22 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Retirada dos livros das estantes de trocas e desejos após aprovação da troca | 0.5 | Para fazer |
+| 25 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Notificações por email sobre solicitações de troca recebidas | 1 | Para fazer |
+| 28 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Leitor | Identificação e remoção automática de comentários ofensivos | 2 | Para fazer |
+| 29 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Dashboard para visualização de dados estatísticos gerais da plataforma para os administradores | 1 | Para fazer |
+| 30 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Dashboard para visualização de dados estatísticos específicos de cada leitor para os administradores | 1 | Para fazer |
+| 32 | ![#4CAF50](https://via.placeholder.com/15/4CAF50/000000?text=+) Baixa | Administrador | Realização de backups regulares do sistema | 2 | Para fazer |
 
 ## Requisitos Não Funcionais (RNF)
 
