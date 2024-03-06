@@ -32,50 +32,50 @@
 
 ## Diagramas de Sequência
 
-### Diagrama Sequencia AddBook
+### Diagrama Sequencia - Adicionar Livro à Estante Pessoal
 ![Diagrama Sequencia AddBook](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/AddBook.png)
 
-### Diagrama Sequencia AddToTradelistFromPersonal
+### Diagrama Sequencia - Adicionar Livro à Estante de Troca a partir da Estante Pessoal
 ![Diagrama Sequencia AddToPersonal](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/AddToPersonal.png)
 
-### Diagrama Sequencia AddToWishlist
+### Diagrama Sequencia - Adicionar Livro à Estante de Desejos
 ![Diagrama Sequencia AddToWishlist](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/AddToWishlist.png)
 
-### Diagrama Sequencia Backup
+### Diagrama Sequencia - Realizar Backup do Sistema
 ![Diagrama Sequencia Backup](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/Backup.png)
 
-### Diagrama Sequencia BanUser
+### Diagrama Sequencia - Banir um Leitor
 ![Diagrama Sequencia BanUser](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/BanUser.png)
 
-### Diagrama Sequencia BookRecomendations
+### Diagrama Sequencia - Recomendação de Livros
 ![Diagrama Sequencia BookRecomendations](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/BookRecomendations.png)
 
-### Diagrama Sequencia CommentBook
+### Diagrama Sequencia - Inserir Comentários num Livro
 ![Diagrama Sequencia CommentBook](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/CommentBook.png)
 
-### Diagrama Sequencia DownloadBook
+### Diagrama Sequencia - Realizar Download de um Livro de Domínio Público
 ![Diagrama Sequencia DownloadBook](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/DownloadBook.png)
 
-### Diagrama Sequencia RateBook
+### Diagrama Sequencia - Inserir Avaliação de um Livro
 ![Diagrama Sequencia RateBook](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/RateBook.png)
 
-### Diagrama Sequencia RegisterUser
+### Diagrama Sequencia - Registo de um Utilizador (Leitor)
 ![Diagrama Sequencia RegisterUser](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/RegisterUser.png)
 
-### Diagrama Sequencia RequestTrade
+### Diagrama Sequencia - Solicitar Troca Direta na Estante de Troca do Perfil de um Leitor
 ![Diagrama Sequencia RequestTrade](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/RequestTrade.png)
 
-### Diagrama Sequencia RespondTrade
+### Diagrama Sequencia - Aceitação/Recusa da Solicitação de Troca
 ![Diagrama Sequencia RespondTrade](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/RespondTrade.png)
 
-### Diagrama Sequencia SeachBookFromUser
+### Diagrama Sequencia - Pesquisa de um Livro numa Estante dentro do Perfil de um Leitor
 ![Diagrama Sequencia SeachBookFromUser](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/SeachBookFromUser.png)
 
-### Diagrama Sequencia SearchBooks
+### Diagrama Sequencia - Pesquisa de um Livro no Sistema
 ![Diagrama Sequencia SearchBooks](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/SearchBooks.png)
 
-### Diagrama Sequencia SearchUser
+### Diagrama Sequencia - Pesquisa de um Utilizador (Leitor) no Sistema
 ![Diagrama Sequencia SearchUser](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/SearchUser.png)
 
-### Diagrama Sequencia ViewStatistics
+### Diagrama Sequencia - Dashboard Monitorização e Estatísticas do Sistema
 ![Diagrama Sequencia ViewStatistics](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/SequenceDiagram/ViewStatistics.png)
