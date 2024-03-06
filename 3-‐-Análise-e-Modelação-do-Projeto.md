@@ -28,7 +28,7 @@
 
 ## Diagrama ER
 
-(a fazer...)
+![Diagrama Entidade Relação](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/PageTurner%20-%20DiagramaER.png)
 
 ## Diagramas de Sequência
 
