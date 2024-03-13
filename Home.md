@@ -1,6 +1,7 @@
 # PageTurner - Plataforma de Avaliação de Livros
 
 _Atualizado apenas a 13/03/2024._
+_A documentação atualizada está na pasta "Documentação"._
 
 Bem-vindo ao PageTurner, uma plataforma online onde os apaixonados por livros podem partilhar as suas experiências de leitura, descobrir novos títulos e interagir com outros membros da comunidade literária.
 
