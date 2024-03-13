@@ -1,5 +1,7 @@
 # PageTurner - Plataforma de Avaliação de Livros
 
+_Atualizado apenas a 13/03/2024._
+
 Bem-vindo ao PageTurner, uma plataforma online onde os apaixonados por livros podem partilhar as suas experiências de leitura, descobrir novos títulos e interagir com outros membros da comunidade literária.
 
 [![Banner PageTurner](https://github.com/hs1lva/PageTurner/raw/main/img/logos/banner.jpg)](https://link_para_seu_destino)
