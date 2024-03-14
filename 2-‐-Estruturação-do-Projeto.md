@@ -21,7 +21,7 @@
 | 1 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Registo, alteração, remoção e visualização do perfil do leitor | 1 | Para fazer |
 | 5 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Gestão da estante pessoal (livros) | 3 | Para fazer |
 | 8 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Pesquisa e acesso ao perfil de um livro | 1 | Para fazer |
-| 10 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Comentário sobre um livro na estante pessoal | 2 | |
+| 10 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Comentário sobre um livro na estante pessoal | 2 | Para fazer |
 | 11 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Visualização de comentários de outros leitores sobre um livro | 1 | Para fazer |
 | 12 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Visualização da pontuação geral (avaliação) de um livro | 1 | Para fazer |
 | 23 | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Alta | Leitor | Recomendação de livros similares com base nos interesses do leitor | 3 | Para fazer |
