@@ -24,7 +24,7 @@
 
 ## Diagrama de Classes
 
-(a fazer...)
+![Diagrama de Classes](https://github.com/hs1lva/PageTurner/blob/main/img/modela%C3%A7%C3%A3o/PageTurner%20-%20Diagrama%20de%20Classes.jpeg)
 
 ## Diagrama ER
 
